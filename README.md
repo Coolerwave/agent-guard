@@ -2,6 +2,10 @@
 
 A small spending guard that sits between an AI agent and a payment call.
 
+![Built with Grok](https://img.shields.io/badge/built%20with-Grok-black)
+
+Built with Grok.
+
 **Test payments only. No network, no real money, no real AI model.** The demo agent is a scripted simulation.
 
 AI agents are starting to get wallets. This repo shows one simple pattern for keeping them on a leash: limits, a human check for big payments, and a log of everything.
